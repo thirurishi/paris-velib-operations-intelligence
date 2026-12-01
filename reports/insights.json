@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-30T14:26:16+00:00",
-  "days_collected": 26,
-  "snapshots": 2231,
+  "generated_at": "2026-12-01T21:57:16+00:00",
+  "days_collected": 27,
+  "snapshots": 2357,
   "first_day": "2026-11-05",
-  "last_day": "2026-11-30",
+  "last_day": "2026-12-01",
   "stations": 1505,
-  "avg_coverage": 0.9414166666666667,
-  "empty_station_hours_per_day": 1488.7,
-  "top20_share_of_empty_hours": 0.10661364643927079,
+  "avg_coverage": 0.94376,
+  "empty_station_hours_per_day": 1516.3,
+  "top20_share_of_empty_hours": 0.10663738408979992,
   "top20_empty_stations": [
     {
       "station_code": "32305",
       "name": "Saint-Germain - Verdun",
       "area": "Romainville",
-      "empty_hours_per_day": 22.27
+      "empty_hours_per_day": 22.63
     },
     {
       "station_code": "5110",
@@ -25,239 +25,239 @@
       "station_code": "20029",
       "name": "Fr\u00e8res Flavien - Porte des Lilas",
       "area": "Lilas",
-      "empty_hours_per_day": 8.87
+      "empty_hours_per_day": 9.27
     },
     {
       "station_code": "20205",
       "name": "Haxo - Darcy",
       "area": "Paris 20e",
-      "empty_hours_per_day": 7.37
+      "empty_hours_per_day": 7.38
     },
     {
       "station_code": "20117",
       "name": "Saint-Fargeau - Mortier",
       "area": "Paris 20e",
-      "empty_hours_per_day": 7.03
-    },
-    {
-      "station_code": "19038",
-      "name": "Lassus - Delouvain",
-      "area": "Paris 19e",
-      "empty_hours_per_day": 6.58
-    },
-    {
-      "station_code": "20119",
-      "name": "Square des Saint-Simoniens",
-      "area": "Paris 20e",
-      "empty_hours_per_day": 6.57
-    },
-    {
-      "station_code": "20110",
-      "name": "Gambetta - Tourelles",
-      "area": "Paris 20e",
-      "empty_hours_per_day": 6.56
+      "empty_hours_per_day": 7.16
     },
     {
       "station_code": "20027",
       "name": "Porte de M\u00e9nilmontant",
       "area": "Paris 20e",
-      "empty_hours_per_day": 6.5
+      "empty_hours_per_day": 6.9
     },
     {
-      "station_code": "20137",
-      "name": "Borr\u00e9go - Gambetta",
+      "station_code": "20119",
+      "name": "Square des Saint-Simoniens",
       "area": "Paris 20e",
-      "empty_hours_per_day": 6.48
+      "empty_hours_per_day": 6.81
     },
     {
-      "station_code": "19208",
-      "name": "S\u00e9rurier - Alphonse Aulard",
+      "station_code": "20110",
+      "name": "Gambetta - Tourelles",
+      "area": "Paris 20e",
+      "empty_hours_per_day": 6.73
+    },
+    {
+      "station_code": "19038",
+      "name": "Lassus - Delouvain",
       "area": "Paris 19e",
-      "empty_hours_per_day": 6.45
+      "empty_hours_per_day": 6.68
     },
     {
       "station_code": "20019",
       "name": "Place du Maquis du Vercors",
       "area": "Paris 20e",
-      "empty_hours_per_day": 6.4
+      "empty_hours_per_day": 6.67
+    },
+    {
+      "station_code": "20137",
+      "name": "Borr\u00e9go - Gambetta",
+      "area": "Paris 20e",
+      "empty_hours_per_day": 6.64
     },
     {
       "station_code": "20035",
       "name": "Pyr\u00e9n\u00e9es - M\u00e9nilmontant",
       "area": "Paris 20e",
-      "empty_hours_per_day": 6.38
+      "empty_hours_per_day": 6.52
     },
     {
-      "station_code": "20036",
-      "name": "M\u00e9nilmontant - Pelleport",
-      "area": "Paris 20e",
-      "empty_hours_per_day": 6.08
+      "station_code": "19208",
+      "name": "S\u00e9rurier - Alphonse Aulard",
+      "area": "Paris 19e",
+      "empty_hours_per_day": 6.28
     },
     {
       "station_code": "19040",
       "name": "Belleville - T\u00e9l\u00e9graphe",
       "area": "Paris 19e",
-      "empty_hours_per_day": 6.0
+      "empty_hours_per_day": 6.24
+    },
+    {
+      "station_code": "20036",
+      "name": "M\u00e9nilmontant - Pelleport",
+      "area": "Paris 20e",
+      "empty_hours_per_day": 6.23
     },
     {
       "station_code": "19210",
       "name": "Place des F\u00eates - Solitaires",
       "area": "Paris 19e",
-      "empty_hours_per_day": 5.73
+      "empty_hours_per_day": 5.91
     },
     {
       "station_code": "20037",
       "name": "Gambetta - Saint Fargeau",
       "area": "Paris 20e",
-      "empty_hours_per_day": 5.67
-    },
-    {
-      "station_code": "18208",
-      "name": "Tourlaque - Damr\u00e9mont",
-      "area": "Paris 18e",
-      "empty_hours_per_day": 5.65
-    },
-    {
-      "station_code": "19121",
-      "name": "Belleville -  Pr\u00e9 Saint-Gervais",
-      "area": "Paris 19e",
-      "empty_hours_per_day": 5.62
+      "empty_hours_per_day": 5.75
     },
     {
       "station_code": "20103",
       "name": "Le Vau - Maurice Bertaux",
       "area": "Paris 20e",
-      "empty_hours_per_day": 5.57
+      "empty_hours_per_day": 5.74
+    },
+    {
+      "station_code": "18208",
+      "name": "Tourlaque - Damr\u00e9mont",
+      "area": "Paris 18e",
+      "empty_hours_per_day": 5.61
+    },
+    {
+      "station_code": "19121",
+      "name": "Belleville -  Pr\u00e9 Saint-Gervais",
+      "area": "Paris 19e",
+      "empty_hours_per_day": 5.6
     }
   ],
-  "full_station_hours_per_day": 889.7,
+  "full_station_hours_per_day": 909.6,
   "top20_full_stations": [
     {
       "station_code": "6021",
       "name": "Beaux-Arts - Bonaparte",
       "area": "Paris 6e",
-      "full_hours_per_day": 4.77
+      "full_hours_per_day": 4.89
     },
     {
       "station_code": "12027",
       "name": "Montgallet - Charenton",
       "area": "Paris 12e",
-      "full_hours_per_day": 4.63
-    },
-    {
-      "station_code": "44004",
-      "name": "Place de l'Eglise - Vitry-sur-Seine",
-      "area": "Vitry-sur-Seine",
-      "full_hours_per_day": 4.59
-    },
-    {
-      "station_code": "1018",
-      "name": "Alger - Rivoli",
-      "area": "Paris 1er",
-      "full_hours_per_day": 4.5
-    },
-    {
-      "station_code": "1025",
-      "name": "Oratoire - Rivoli",
-      "area": "Paris 1er",
-      "full_hours_per_day": 4.5
+      "full_hours_per_day": 4.81
     },
     {
       "station_code": "40013",
       "name": "H\u00f4tel de Ville de Cr\u00e9teil",
       "area": "Cr\u00e9teil",
-      "full_hours_per_day": 4.41
+      "full_hours_per_day": 4.78
     },
     {
       "station_code": "6020",
       "name": "Place Saint-Andr\u00e9 des Arts",
       "area": "Paris 6e",
+      "full_hours_per_day": 4.66
+    },
+    {
+      "station_code": "1025",
+      "name": "Oratoire - Rivoli",
+      "area": "Paris 1er",
+      "full_hours_per_day": 4.57
+    },
+    {
+      "station_code": "44004",
+      "name": "Place de l'Eglise - Vitry-sur-Seine",
+      "area": "Vitry-sur-Seine",
+      "full_hours_per_day": 4.57
+    },
+    {
+      "station_code": "1018",
+      "name": "Alger - Rivoli",
+      "area": "Paris 1er",
+      "full_hours_per_day": 4.4
+    },
+    {
+      "station_code": "2002",
+      "name": "Etienne Marcel - Montorgueil",
+      "area": "Paris 2e",
       "full_hours_per_day": 4.16
     },
     {
       "station_code": "6016",
       "name": "Danton - Serpente",
       "area": "Paris 6e",
-      "full_hours_per_day": 4.02
-    },
-    {
-      "station_code": "92008",
-      "name": "H\u00f4tel de Ville de Nanterre",
-      "area": "Nanterre",
-      "full_hours_per_day": 4.01
-    },
-    {
-      "station_code": "26010",
-      "name": "Louis Armand - Bernard Palissy",
-      "area": "Asni\u00e8res-sur-Seine",
-      "full_hours_per_day": 3.89
+      "full_hours_per_day": 4.1
     },
     {
       "station_code": "2004",
       "name": "Square Pierre Lazareff",
       "area": "Paris 2e",
-      "full_hours_per_day": 3.85
+      "full_hours_per_day": 4.01
     },
     {
-      "station_code": "2002",
-      "name": "Etienne Marcel - Montorgueil",
-      "area": "Paris 2e",
-      "full_hours_per_day": 3.84
-    },
-    {
-      "station_code": "44003",
-      "name": "Gabriel P\u00e9ri - Danielle Casanova",
-      "area": "Vitry-sur-Seine",
-      "full_hours_per_day": 3.65
-    },
-    {
-      "station_code": "4201",
-      "name": "Quai des C\u00e9lestins - Henri IV",
-      "area": "Paris 4e",
-      "full_hours_per_day": 3.65
+      "station_code": "92008",
+      "name": "H\u00f4tel de Ville de Nanterre",
+      "area": "Nanterre",
+      "full_hours_per_day": 3.86
     },
     {
       "station_code": "1024",
       "name": "Coquilli\u00e8re - Louvre",
       "area": "Paris 1er",
-      "full_hours_per_day": 3.64
+      "full_hours_per_day": 3.85
     },
     {
-      "station_code": "12166",
-      "name": "Parc Floral du Bel Air",
-      "area": "Paris 12e",
-      "full_hours_per_day": 3.62
+      "station_code": "1012",
+      "name": "Jean-Jacques Rousseau - Deux Ecus",
+      "area": "Paris 1er",
+      "full_hours_per_day": 3.83
     },
     {
-      "station_code": "6107",
-      "name": "Place Alphonse Deville",
-      "area": "Paris 6e",
-      "full_hours_per_day": 3.61
-    },
-    {
-      "station_code": "4109",
-      "name": "Mornay - Sully",
+      "station_code": "4201",
+      "name": "Quai des C\u00e9lestins - Henri IV",
       "area": "Paris 4e",
-      "full_hours_per_day": 3.59
+      "full_hours_per_day": 3.8
     },
     {
-      "station_code": "11022",
-      "name": "Roquette - Auguste Laurent",
-      "area": "Paris 11e",
-      "full_hours_per_day": 3.56
+      "station_code": "26010",
+      "name": "Louis Armand - Bernard Palissy",
+      "area": "Asni\u00e8res-sur-Seine",
+      "full_hours_per_day": 3.79
+    },
+    {
+      "station_code": "12031",
+      "name": "Gabriel Lam\u00e9",
+      "area": "Paris 12e",
+      "full_hours_per_day": 3.78
     },
     {
       "station_code": "1026",
       "name": "Place du Lieutenant Henri Karcher",
       "area": "Paris 1er",
-      "full_hours_per_day": 3.56
+      "full_hours_per_day": 3.75
+    },
+    {
+      "station_code": "12166",
+      "name": "Parc Floral du Bel Air",
+      "area": "Paris 12e",
+      "full_hours_per_day": 3.72
+    },
+    {
+      "station_code": "4109",
+      "name": "Mornay - Sully",
+      "area": "Paris 4e",
+      "full_hours_per_day": 3.7
+    },
+    {
+      "station_code": "44003",
+      "name": "Gabriel P\u00e9ri - Danielle Casanova",
+      "area": "Vitry-sur-Seine",
+      "full_hours_per_day": 3.67
     }
   ],
   "weekday_peak_empty_hour": 10,
-  "weekday_peak_empty_share": 0.0847,
+  "weekday_peak_empty_share": 0.0851,
   "weekday_peak_full_hour": 11,
-  "weekday_peak_full_share": 0.0511,
-  "weekday_min_empty_share": 0.0228,
+  "weekday_peak_full_share": 0.052,
+  "weekday_min_empty_share": 0.0224,
   "areas_draining_am": [
     {
       "area": "Asni\u00e8res-sur-Seine",
@@ -269,22 +269,22 @@
     },
     {
       "area": "Paris 18e",
-      "am_change": -0.203
+      "am_change": -0.20700000000000002
     }
   ],
   "areas_filling_am": [
     {
       "area": "Paris 2e",
-      "am_change": 0.29999999999999993
+      "am_change": 0.30099999999999993
     },
     {
       "area": "Paris 8e",
-      "am_change": 0.257
+      "am_change": 0.262
     },
     {
       "area": "Paris 1er",
-      "am_change": 0.20800000000000007
+      "am_change": 0.21300000000000008
     }
   ],
-  "rain_activity_change": -0.07076622500396157
+  "rain_activity_change": -0.07641112101311687
 }
