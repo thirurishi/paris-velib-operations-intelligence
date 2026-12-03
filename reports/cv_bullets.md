@@ -1,6 +1,6 @@
 # CV bullets (auto-filled with real numbers)
 
-- Built an automated pipeline collecting live data from 1,505 Vélib' stations every 15 minutes (3.5 million records over 27 days) with Python, GitHub Actions, Parquet and DuckDB.
-- Found that 20 stations cause 11% of the network's 1,516 daily empty-station hours (SQL/DuckDB, Power BI).
+- Built an automated pipeline collecting live data from 1,505 Vélib' stations every 15 minutes (3.7 million records over 29 days) with Python, GitHub Actions, Parquet and DuckDB.
+- Found that 20 stations cause 11% of the network's 1,470 daily empty-station hours (SQL/DuckDB, Power BI).
 - Forecast station availability 2 hours ahead with LightGBM, reducing error by 14% vs. a persistence baseline; explained drivers with SHAP.
 - Designed an OR-Tools truck rebalancing planner (vehicle routing with capacity and time limits), delivered as a live Streamlit app and a Power BI dashboard.
