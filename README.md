@@ -13,7 +13,7 @@
 
 **Data collected so far:**
 <!-- AUTO:STATUS -->
-**29 days** collected (2026-11-05 → 2026-12-03) · **2,474 snapshots** · ~**3.7 million** station records · average coverage **95%** of 15-minute slots · 1,505 stations. _Last refreshed 2026-12-03 03:06 UTC._
+**30 days** collected (2026-11-05 → 2026-12-04) · **2,576 snapshots** · ~**3.9 million** station records · average coverage **95%** of 15-minute slots · 1,505 stations. _Last refreshed 2026-12-04 04:47 UTC._
 <!-- /AUTO:STATUS -->
 
 ---
@@ -27,10 +27,10 @@ The operator moves bikes with a small truck fleet, so the real question is:
 
 **Key findings** (computed automatically from the collected data, refreshed nightly):
 <!-- AUTO:INSIGHTS -->
-1. **Shortages are concentrated.** Across 1,505 stations the network logs **1,470.1 empty-station hours per day**; the worst 20 stations cause **10.7%** of them.
+1. **Shortages are concentrated.** Across 1,505 stations the network logs **1,478.2 empty-station hours per day**; the worst 20 stations cause **10.7%** of them.
 2. **Rush hours drive the problem.** On weekdays the share of empty stations peaks at **10:00** (8.5% of stations, vs 2.2% at the quietest hour); full stations peak at **11:00** (5.2%).
-3. **Morning commute moves bikes one way.** Between 5:00 and 9:00 on weekdays, stations drain in Asnières-sur-Seine (-33%), Paris 18e (-21%), Clichy (-21%) and fill up in Paris 2e (+30%), Paris 8e (+26%), Paris 1er (+21%) (change in average fill ratio).
-4. **Rain cuts usage.** Weekday daytime activity is **-6%** in rainy slots compared with dry ones.
+3. **Morning commute moves bikes one way.** Between 5:00 and 9:00 on weekdays, stations drain in Asnières-sur-Seine (-34%), Clichy (-22%), Lilas (-21%) and fill up in Neuilly-sur-Seine (+7%), Bobigny (+5%), Vincennes (+4%) (change in average fill ratio).
+4. **Rain cuts usage.** Weekday daytime activity is **-7%** in rainy slots compared with dry ones.
 
 Full list of the worst stations: [`reports/insights.md`](reports/insights.md).
 <!-- /AUTO:INSIGHTS -->
