@@ -13,7 +13,7 @@
 
 **Data collected so far:**
 <!-- AUTO:STATUS -->
-**30 days** collected (2026-11-05 → 2026-12-04) · **2,576 snapshots** · ~**3.9 million** station records · average coverage **95%** of 15-minute slots · 1,505 stations. _Last refreshed 2026-12-04 04:47 UTC._
+**31 days** collected (2026-11-05 → 2026-12-05) · **2,704 snapshots** · ~**4.1 million** station records · average coverage **95%** of 15-minute slots · 1,506 stations. _Last refreshed 2026-12-05 12:36 UTC._
 <!-- /AUTO:STATUS -->
 
 ---
@@ -27,9 +27,9 @@ The operator moves bikes with a small truck fleet, so the real question is:
 
 **Key findings** (computed automatically from the collected data, refreshed nightly):
 <!-- AUTO:INSIGHTS -->
-1. **Shortages are concentrated.** Across 1,505 stations the network logs **1,478.2 empty-station hours per day**; the worst 20 stations cause **10.7%** of them.
-2. **Rush hours drive the problem.** On weekdays the share of empty stations peaks at **10:00** (8.5% of stations, vs 2.2% at the quietest hour); full stations peak at **11:00** (5.2%).
-3. **Morning commute moves bikes one way.** Between 5:00 and 9:00 on weekdays, stations drain in Asnières-sur-Seine (-34%), Clichy (-22%), Lilas (-21%) and fill up in Neuilly-sur-Seine (+7%), Bobigny (+5%), Vincennes (+4%) (change in average fill ratio).
+1. **Shortages are concentrated.** Across 1,506 stations the network logs **1,494.0 empty-station hours per day**; the worst 20 stations cause **10.7%** of them.
+2. **Rush hours drive the problem.** On weekdays the share of empty stations peaks at **11:00** (8.4% of stations, vs 2.2% at the quietest hour); full stations peak at **11:00** (5.1%).
+3. **Morning commute moves bikes one way.** Between 5:00 and 9:00 on weekdays, stations drain in Asnières-sur-Seine (-34%), Clichy (-21%), Paris 18e (-21%) and fill up in Paris 2e (+31%), Paris 8e (+26%), Paris 1er (+22%) (change in average fill ratio).
 4. **Rain cuts usage.** Weekday daytime activity is **-7%** in rainy slots compared with dry ones.
 
 Full list of the worst stations: [`reports/insights.md`](reports/insights.md).
