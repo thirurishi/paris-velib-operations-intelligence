@@ -13,7 +13,7 @@
 
 **Data collected so far:**
 <!-- AUTO:STATUS -->
-**32 days** collected (2026-11-05 → 2026-12-06) · **2,800 snapshots** · ~**4.2 million** station records · average coverage **95%** of 15-minute slots · 1,506 stations. _Last refreshed 2026-12-06 12:36 UTC._
+**33 days** collected (2026-11-05 → 2026-12-07) · **2,902 snapshots** · ~**4.4 million** station records · average coverage **95%** of 15-minute slots · 1,506 stations. _Last refreshed 2026-12-07 14:12 UTC._
 <!-- /AUTO:STATUS -->
 
 ---
@@ -27,10 +27,10 @@ The operator moves bikes with a small truck fleet, so the real question is:
 
 **Key findings** (computed automatically from the collected data, refreshed nightly):
 <!-- AUTO:INSIGHTS -->
-1. **Shortages are concentrated.** Across 1,506 stations the network logs **1,476.8 empty-station hours per day**; the worst 20 stations cause **10.7%** of them.
-2. **Rush hours drive the problem.** On weekdays the share of empty stations peaks at **11:00** (8.4% of stations, vs 2.2% at the quietest hour); full stations peak at **11:00** (5.1%).
-3. **Morning commute moves bikes one way.** Between 5:00 and 9:00 on weekdays, stations drain in Asnières-sur-Seine (-34%), Clichy (-21%), Paris 18e (-21%) and fill up in Paris 2e (+31%), Paris 8e (+26%), Paris 1er (+22%) (change in average fill ratio).
-4. **Rain cuts usage.** Weekday daytime activity is **-7%** in rainy slots compared with dry ones.
+1. **Shortages are concentrated.** Across 1,506 stations the network logs **1,484.7 empty-station hours per day**; the worst 20 stations cause **10.7%** of them.
+2. **Rush hours drive the problem.** On weekdays the share of empty stations peaks at **11:00** (8.4% of stations, vs 2.2% at the quietest hour); full stations peak at **11:00** (5.2%).
+3. **Morning commute moves bikes one way.** Between 5:00 and 9:00 on weekdays, stations drain in Asnières-sur-Seine (-33%), Clichy (-21%), Paris 18e (-21%) and fill up in Paris 2e (+30%), Paris 8e (+26%), Paris 1er (+21%) (change in average fill ratio).
+4. **Rain cuts usage.** Weekday daytime activity is **-6%** in rainy slots compared with dry ones.
 
 Full list of the worst stations: [`reports/insights.md`](reports/insights.md).
 <!-- /AUTO:INSIGHTS -->
@@ -83,17 +83,17 @@ rather than silently dropped. Data health is tracked in `mart_data_quality` and 
   "≤ 2 bikes now" alert rule. Retrained every Monday by the nightly build.
 
 <!-- AUTO:MODEL -->
-Test period: 2026-11-23 → 2026-11-30 (time-based split).
+Test period: 2026-11-30 → 2026-12-07 (time-based split).
 
 | Forecast | Persistence MAE | Seasonal MAE | **LightGBM MAE** | Improvement vs persistence |
 |---|---|---|---|---|
-| Bikes in +1h | 1.58 | 5.84 | **1.54** | 3% |
-| Bikes in +2h | 2.45 | 5.83 | **2.10** | 14% |
+| Bikes in +1h | 1.71 | 5.90 | **1.66** | 3% |
+| Bikes in +2h | 2.64 | 5.90 | **2.30** | 13% |
 
 | 2-hour alert | Rule (≤ 2 now) precision / recall | **LightGBM precision / recall** |
 |---|---|---|
-| Station runs empty | 0.48 / 0.79 | **0.82 / 0.52** |
-| Station gets full | 0.52 / 0.73 | **0.83 / 0.54** |
+| Station runs empty | 0.47 / 0.77 | **0.77 / 0.56** |
+| Station gets full | 0.53 / 0.72 | **0.78 / 0.57** |
 
 **What drives the predictions (SHAP):**
 
