@@ -3,76 +3,76 @@
     {
       "horizon": "1h",
       "method": "Persistence (same as now)",
-      "mae_bikes": 1.707,
+      "mae_bikes": 1.684,
       "vs_persistence": 0.0
     },
     {
       "horizon": "1h",
       "method": "Seasonal (last week, else yesterday)",
-      "mae_bikes": 5.901,
-      "vs_persistence": 2.456
+      "mae_bikes": 5.862,
+      "vs_persistence": 2.481
     },
     {
       "horizon": "1h",
       "method": "LightGBM",
-      "mae_bikes": 1.66,
-      "vs_persistence": -0.027
+      "mae_bikes": 1.527,
+      "vs_persistence": -0.093
     },
     {
       "horizon": "2h",
       "method": "Persistence (same as now)",
-      "mae_bikes": 2.636,
+      "mae_bikes": 2.588,
       "vs_persistence": 0.0
     },
     {
       "horizon": "2h",
       "method": "Seasonal (last week, else yesterday)",
-      "mae_bikes": 5.899,
-      "vs_persistence": 1.238
+      "mae_bikes": 5.858,
+      "vs_persistence": 1.263
     },
     {
       "horizon": "2h",
       "method": "LightGBM",
-      "mae_bikes": 2.299,
-      "vs_persistence": -0.128
+      "mae_bikes": 2.105,
+      "vs_persistence": -0.187
     }
   ],
   "alerts": [
     {
       "event": "empty_2h",
       "method": "Rule: <= 2 now",
-      "base_rate": 0.097,
-      "precision": 0.47,
-      "recall": 0.765,
-      "avg_precision": 0.382,
-      "alerts_per_slot": 237.0
+      "base_rate": 0.1054,
+      "precision": 0.494,
+      "recall": 0.77,
+      "avg_precision": 0.405,
+      "alerts_per_slot": 246.6
     },
     {
       "event": "empty_2h",
       "method": "LightGBM",
-      "base_rate": 0.097,
-      "precision": 0.77,
-      "recall": 0.56,
-      "avg_precision": 0.757,
-      "alerts_per_slot": 105.9
+      "base_rate": 0.1054,
+      "precision": 0.758,
+      "recall": 0.581,
+      "avg_precision": 0.765,
+      "alerts_per_slot": 121.4
     },
     {
       "event": "full_2h",
       "method": "Rule: <= 2 now",
-      "base_rate": 0.0648,
-      "precision": 0.527,
-      "recall": 0.718,
-      "avg_precision": 0.396,
-      "alerts_per_slot": 132.5
+      "base_rate": 0.0636,
+      "precision": 0.524,
+      "recall": 0.725,
+      "avg_precision": 0.397,
+      "alerts_per_slot": 132.3
     },
     {
       "event": "full_2h",
       "method": "LightGBM",
-      "base_rate": 0.0648,
-      "precision": 0.784,
-      "recall": 0.569,
+      "base_rate": 0.0636,
+      "precision": 0.75,
+      "recall": 0.611,
       "avg_precision": 0.766,
-      "alerts_per_slot": 70.6
+      "alerts_per_slot": 77.8
     }
   ]
 }
