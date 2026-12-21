@@ -44,6 +44,23 @@ each truck's capacity and shift. A small set of chronic problem stations deserve
 next 2 hours and compares OR-Tools against *no action*, a *greedy* dispatcher and visiting the same risky
 stations in a *random order* (see the "Rebalancing plan" tab).
 
+Backtest on 32 weekday slots (08:00, 12:00, 17:00, 7–21 Dec 2026), 3 trucks with 20 bikes each, 2-hour shift:
+
+| Strategy | Stations served | Problem-hours prevented (of ~55) | Bikes moved |
+|---|---|---|---|
+| No action | 0 | 0 | 0 |
+| Random order | 10.2 | 9.3 (17%) | 87 |
+| Greedy (best value per minute) | 17.2 | 15.7 (29%) | 146 |
+| OR-Tools routing | 16.9 | 15.4 (28%) | 149 |
+
+- **Planning beats a naive dispatcher:** prioritised routes prevent **~66% more empty/full station-hours** than
+  visiting the same risky stations in random order (15.4 vs 9.3 per 2-hour window).
+- **Honest finding:** with only 3 trucks, a simple greedy rule does as well as OR-Tools. The gain comes from
+  ranking stops by forecast risk, not from the solver. OR-Tools should matter more with more trucks, real road
+  times and tighter constraints (see *Next*).
+
+Details: [`reports/impact_eval.md`](reports/impact_eval.md) · reproduce with `python scripts/evaluate_impact.py`.
+
 ---
 
 ## Architecture
@@ -62,6 +79,9 @@ stations in a *random order* (see the "Rebalancing plan" tab).
 | Quality | pytest, ruff, CI, Docker | 26 tests, lint on every push, containerised app |
 
 ## Data
+
+> **About the commit count:** almost all commits are automatic. The GitHub Actions collector saves a new data
+> snapshot every 15 minutes. The code itself was written in a much smaller number of commits.
 
 | Data | Source | Collection |
 |---|---|---|
