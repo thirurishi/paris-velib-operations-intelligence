@@ -13,7 +13,7 @@
 
 **Data collected so far:**
 <!-- AUTO:STATUS -->
-**48 days** collected (2026-11-05 → 2026-12-22) · **4,329 snapshots** · ~**6.5 million** station records · average coverage **97%** of 15-minute slots · 1,507 stations. _Last refreshed 2026-12-22 10:46 UTC._
+**49 days** collected (2026-11-05 → 2026-12-23) · **4,426 snapshots** · ~**6.7 million** station records · average coverage **97%** of 15-minute slots · 1,508 stations. _Last refreshed 2026-12-23 10:54 UTC._
 <!-- /AUTO:STATUS -->
 
 ---
@@ -27,10 +27,10 @@ The operator moves bikes with a small truck fleet, so the real question is:
 
 **Key findings** (computed automatically from the collected data, refreshed nightly):
 <!-- AUTO:INSIGHTS -->
-1. **Shortages are concentrated.** Across 1,507 stations the network logs **1,516.8 empty-station hours per day**; the worst 20 stations cause **9.6%** of them.
-2. **Rush hours drive the problem.** On weekdays the share of empty stations peaks at **11:00** (8.6% of stations, vs 2.3% at the quietest hour); full stations peak at **11:00** (5.2%).
-3. **Morning commute moves bikes one way.** Between 5:00 and 9:00 on weekdays, stations drain in Asnières-sur-Seine (-33%), Alfortville (-22%), Clichy (-21%) and fill up in Paris 2e (+30%), Paris 8e (+26%), Paris 1er (+21%) (change in average fill ratio).
-4. **Rain cuts usage.** Weekday daytime activity is **-9%** in rainy slots compared with dry ones.
+1. **Shortages are concentrated.** Across 1,508 stations the network logs **1,515.5 empty-station hours per day**; the worst 20 stations cause **9.6%** of them.
+2. **Rush hours drive the problem.** On weekdays the share of empty stations peaks at **12:00** (8.5% of stations, vs 2.2% at the quietest hour); full stations peak at **11:00** (5.2%).
+3. **Morning commute moves bikes one way.** Between 5:00 and 9:00 on weekdays, stations drain in Asnières-sur-Seine (-33%), Alfortville (-21%), Vanves (-21%) and fill up in Paris 2e (+30%), Paris 8e (+26%), Paris 1er (+21%) (change in average fill ratio).
+4. **Rain cuts usage.** Weekday daytime activity is **-8%** in rainy slots compared with dry ones.
 
 Full list of the worst stations: [`reports/insights.md`](reports/insights.md).
 <!-- /AUTO:INSIGHTS -->
