@@ -13,7 +13,7 @@
 
 **Data collected so far:**
 <!-- AUTO:STATUS -->
-**58 days** collected (2026-11-05 → 2027-01-01) · **5,202 snapshots** · ~**7.8 million** station records · average coverage **96%** of 15-minute slots · 1,508 stations. _Last refreshed 2027-01-01 11:50 UTC._
+**59 days** collected (2026-11-05 → 2027-01-02) · **5,294 snapshots** · ~**8.0 million** station records · average coverage **96%** of 15-minute slots · 1,508 stations. _Last refreshed 2027-01-02 10:49 UTC._
 <!-- /AUTO:STATUS -->
 
 ---
@@ -27,10 +27,10 @@ The operator moves bikes with a small truck fleet, so the real question is:
 
 **Key findings** (computed automatically from the collected data, refreshed nightly):
 <!-- AUTO:INSIGHTS -->
-1. **Shortages are concentrated.** Across 1,508 stations the network logs **1,393.5 empty-station hours per day**; the worst 20 stations cause **9.6%** of them.
+1. **Shortages are concentrated.** Across 1,508 stations the network logs **1,379.7 empty-station hours per day**; the worst 20 stations cause **9.7%** of them.
 2. **Rush hours drive the problem.** On weekdays the share of empty stations peaks at **12:00** (7.5% of stations, vs 2.1% at the quietest hour); full stations peak at **11:00** (4.7%).
 3. **Morning commute moves bikes one way.** Between 5:00 and 9:00 on weekdays, stations drain in Asnières-sur-Seine (-29%), Alfortville (-19%), Clichy (-19%) and fill up in Paris 2e (+26%), Paris 8e (+23%), Paris 1er (+19%) (change in average fill ratio).
-4. **Rain cuts usage.** Weekday daytime activity is **-22%** in rainy slots compared with dry ones.
+4. **Rain cuts usage.** Weekday daytime activity is **-24%** in rainy slots compared with dry ones.
 
 Full list of the worst stations: [`reports/insights.md`](reports/insights.md).
 <!-- /AUTO:INSIGHTS -->
